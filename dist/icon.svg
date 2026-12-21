@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12151C"/>
+      <stop offset="100%" stop-color="#242731"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#6A5ACD"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="20" y="20" width="472" height="472" rx="96" fill="none" stroke="url(#brand)" stroke-width="10" stroke-opacity="0.55"/>
+  <circle cx="390" cy="122" r="24" fill="#FF3B5C"/>
+  <text x="256" y="305" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="185" fill="url(#brand)">DZ</text>
+  <text x="256" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="44" letter-spacing="10" fill="#F0F4F8" opacity="0.9">STREAM</text>
+</svg>

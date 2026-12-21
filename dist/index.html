@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#00D2FF" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./tifou-logo.png" />
+    <link rel="apple-touch-icon" href="./tifou-logo.png" />
+    <title>TifouUU -ipt'dz — البث المباشر والسينما الجزائرية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CerRw5nv.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-DLpssRqO.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-hls-DzARp01b.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-icons-C6RP45Lr.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-snmdL18a.css">
+  </head>
+  <body style="background-color:#12151C;color:#F0F4F8;margin:0;" class="bg-[var(--bg-base)] text-zinc-100 antialiased selection:bg-[var(--accent-primary)]/30 selection:text-white overflow-hidden">
+    <div id="root">
+      <div style="min-height:100vh;background:#12151C;color:#F0F4F8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:sans-serif;text-align:center;padding:24px;">
+        <img src="./tifou-logo.png" alt="TifouUU" style="width:76px;height:76px;border-radius:20px;" />
+        <div style="font-size:20px;font-weight:900;color:#00D2FF;">TifouUU -ipt'dz</div>
+        <div id="boot-status" style="font-size:12px;color:#94A3B8;">جاري تشغيل التطبيق...</div>
+      </div>
+    </div>
+    <script>
+      window.addEventListener('error', function(e) {
+        var el = document.getElementById('boot-status');
+        if (el) el.textContent = 'Boot Error: ' + (e.message || e.filename || 'Unknown');
+      });
+      window.addEventListener('unhandledrejection', function(e) {
+        var el = document.getElementById('boot-status');
+        if (el) el.textContent = 'Promise Error: ' + (e.reason && e.reason.message ? e.reason.message : String(e.reason));
+      });
+    </script>
+  </body>
+</html>

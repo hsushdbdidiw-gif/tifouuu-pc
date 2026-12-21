@@ -1,0 +1,20 @@
+{
+  "name": "TifouUU -ipt'dz — البث المباشر والسينما الجزائرية",
+  "short_name": "TifouUU",
+  "description": "تطبيق TifouUU -ipt'dz للبث المباشر والسينما الجزائري فائق السرعة — IPTV & Cinema 1080p",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#12151C",
+  "theme_color": "#00D2FF",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/tifou-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
