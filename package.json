@@ -1,6 +1,6 @@
 {
   "name": "tifouuu-pc",
-  "version": "4.4.0",
+  "version": "4.5.0",
   "description": "TifouUU -ipt'dz Desktop Player for Windows (Electron)",
   "main": "main.js",
   "scripts": {
@@ -15,9 +15,11 @@
     },
     "files": [
       "main.js",
+      "icon.ico",
       "dist/**/*"
     ],
     "win": {
+      "icon": "icon.ico",
       "target": [
         {
           "target": "nsis",

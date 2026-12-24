@@ -9,6 +9,7 @@ function createWindow() {
     minHeight: 600,
     backgroundColor: '#07090e',
     title: "TifouUU -ipt'dz",
+    icon: path.join(__dirname, 'icon.ico'),
     autoHideMenuBar: true,
     webPreferences: {
       contextIsolation: true,
