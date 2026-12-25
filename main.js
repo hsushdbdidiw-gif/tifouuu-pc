@@ -12,6 +12,7 @@ function createWindow() {
     icon: path.join(__dirname, 'icon.ico'),
     autoHideMenuBar: true,
     webPreferences: {
+      preload: path.join(__dirname, 'preload.js'),
       contextIsolation: true,
       nodeIntegration: false,
       webSecurity: false, // Required for direct http:// & https:// IPTV streams
