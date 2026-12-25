@@ -39,15 +39,12 @@ function createWindow() {
 }
 
 app.whenReady().then(() => {
-  // Bypass ISP DNS blackholing of Cloudflare Pages/Workers IPs (e.g. 188.114.96.7 in Algeria)
+  // Force Cloudflare DoH (returns 172.66.x.x instead of ISP/Google's 188.114.96.7 which times out in Algeria)
   try {
     app.configureHostResolver({
       enableBuiltInDns: true,
-      secureDnsMode: 'automatic',
-      secureDnsServers: [
-        'https://cloudflare-dns.com/dns-query',
-        'https://dns.google/dns-query',
-      ],
+      secureDnsMode: 'secure',
+      secureDnsServers: ['https://cloudflare-dns.com/dns-query'],
     });
   } catch {
     // Ignore on older Electron versions if unsupported
