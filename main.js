@@ -39,6 +39,20 @@ function createWindow() {
 }
 
 app.whenReady().then(() => {
+  // Bypass ISP DNS blackholing of Cloudflare Pages/Workers IPs (e.g. 188.114.96.7 in Algeria)
+  try {
+    app.configureHostResolver({
+      enableBuiltInDns: true,
+      secureDnsMode: 'automatic',
+      secureDnsServers: [
+        'https://cloudflare-dns.com/dns-query',
+        'https://dns.google/dns-query',
+      ],
+    });
+  } catch {
+    // Ignore on older Electron versions if unsupported
+  }
+
   createWindow();
 
   app.on('activate', () => {
