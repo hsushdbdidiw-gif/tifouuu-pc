@@ -42,12 +42,12 @@ app.whenReady().then(() => {
   // Force Cloudflare DoH (returns 172.66.x.x instead of ISP/Google's 188.114.96.7 which times out in Algeria)
   try {
     app.configureHostResolver({
-      enableBuiltInDns: true,
+      enableBuiltInResolver: true,
       secureDnsMode: 'secure',
       secureDnsServers: ['https://cloudflare-dns.com/dns-query'],
     });
-  } catch {
-    // Ignore on older Electron versions if unsupported
+  } catch (err) {
+    console.error('Failed to configure DoH host resolver:', err);
   }
 
   createWindow();
